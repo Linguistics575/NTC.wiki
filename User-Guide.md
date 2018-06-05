@@ -1,9 +1,18 @@
+## Introduction
+
 This repository contains code for a spelling correction system for OCR errors in historical text. Our goal of this project is to build a system can automatically recognize and correct spelling errors and generate relatively clean text for next step. 
 
 
 
 ## Requirements
 
+### Windows
+
+If you are Windows users, please download all files and you can run the program by double clicking `gui.exe`. No any other installations are required. 
+
+### Mac OS
+
+If you are Mac OS users, you can just download `gui.app` and run the program by double clicking the icon. However, you are required to install Python3 and NLTK package before running our program.
 
 ### Python installation
 
