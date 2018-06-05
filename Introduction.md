@@ -1,7 +1,3 @@
-# NTC: A Spelling Correction System for OCR Errors in Historical Text
-
-## Introduction
-
 This repository contains code for a spelling correction system for OCR errors in historical text. Our goal of this project is to build a system can automatically recognize and correct spelling errors and generate relatively clean text for next step. 
 
 
