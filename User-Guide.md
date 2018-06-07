@@ -52,7 +52,7 @@ nltk.download(‘punkt’)
 nltk.download(‘average_preceptron_tagger’)
 ```
 
-1. Exit python environment: `exit()`
+4. Exit python environment: `exit()`
 
 Here is an offical tutorial of installing [NLTK](https://www.nltk.org/install.html) and its [data](https://www.nltk.org/data.html). If you have any problems, please feel free to vist. 
 
